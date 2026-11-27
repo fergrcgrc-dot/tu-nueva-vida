@@ -304,6 +304,7 @@ function Landing() {
             </Link>
             <a
               href={CHECKOUT_HREF}
+              rel="nofollow"
               className="rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
             >
               Empezar · {PRICE}
@@ -327,6 +328,7 @@ function Landing() {
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
             <a
               href={CHECKOUT_HREF}
+              rel="nofollow"
               className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
             >
               Empieza el programa · {PRICE}
@@ -383,6 +385,7 @@ function Landing() {
               </p>
               <a
                 href={CHECKOUT_HREF}
+              rel="nofollow"
                 className="mt-6 inline-flex rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
               >
                 Empieza ahora · {PRICE}
@@ -490,6 +493,7 @@ function Landing() {
             </ul>
             <a
               href={CHECKOUT_HREF}
+              rel="nofollow"
               className="mt-10 flex w-full items-center justify-center gap-2 rounded-full bg-primary px-7 py-4 text-base font-semibold text-primary-foreground transition-opacity hover:opacity-90"
             >
               Comprar el programa · {PRICE}
@@ -550,6 +554,7 @@ function Landing() {
           </p>
           <a
             href={CHECKOUT_HREF}
+            rel="nofollow"
             className="mt-8 inline-flex items-center gap-2 rounded-full bg-card px-7 py-3.5 text-sm font-semibold text-card-foreground transition-opacity hover:opacity-90"
           >
             Empieza el programa · {PRICE}

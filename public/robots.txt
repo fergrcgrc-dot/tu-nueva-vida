@@ -1,16 +1,13 @@
 # tunuevavida.eu
 User-agent: *
 Allow: /
-# Zona privada del programa, cuentas y endpoints: no aportan nada al buscador.
-Disallow: /dashboard
-Disallow: /modulos/
-Disallow: /seguimientos/
-Disallow: /admin
-Disallow: /coach
-Disallow: /verificacion-2fa
-Disallow: /set-password
-Disallow: /login
-Disallow: /gracias
+# Solo se bloquean URLs que no deben rastrearse NUNCA:
+# - /comprar crea una sesión de pago en Stripe en cada visita.
+# - /api/ son endpoints (webhook de Stripe), sin HTML.
+# El resto de zonas privadas (login, dashboard, admin, etc.) llevan
+# <meta name="robots" content="noindex">: deben poder rastrearse para que
+# Google lea ese noindex. Bloquearlas aquí provoca el aviso
+# "Bloqueada por robots.txt" en Search Console.
 Disallow: /comprar
 Disallow: /api/
 
